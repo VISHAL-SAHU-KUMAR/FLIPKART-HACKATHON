@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+npm-debug.log*
+
+# Environment
+.env
+backend/.env
+
+# Generated runtime artifacts
+uploads/*
+!uploads/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Local OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

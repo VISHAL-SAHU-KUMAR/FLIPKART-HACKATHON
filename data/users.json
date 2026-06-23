@@ -1,0 +1,23 @@
+[
+  {
+    "id": "USR-8DF84098",
+    "name": "Demo Officer",
+    "email": "demo@trafficvision.ai",
+    "agency": "Gridlock Traffic Cell",
+    "role": "Inspector",
+    "password_hash": "cad3dd9b3b9b767a14ec8f989624e42ce4e05bb5195f4e2dfee9a52492e1d869",
+    "salt": "33d49ded82c578e4ed0155dbf29a22b8",
+    "created_at": "2026-06-23T17:04:16.003921",
+    "updated_at": "2026-06-23T17:11:23.025817"
+  },
+  {
+    "id": "USR-95BCFB1E",
+    "name": "VISHAL",
+    "email": "vishaldubbing057@gmail.com",
+    "agency": "Traffic Enforcement Department",
+    "role": "Officer",
+    "password_hash": "9f1ac5a5f76588acddcd2675cb19da6893b68bd1d1fdc57a852049439fc70e25",
+    "salt": "83e82150a966252414350a1abf299ec9",
+    "created_at": "2026-06-23T17:06:15.233947"
+  }
+]
